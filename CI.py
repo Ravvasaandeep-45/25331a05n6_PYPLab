@@ -1,6 +1,6 @@
 P = float(input("Enter principle amount = "))
 R = float(input("Enter rate of interest = "))
-T = float(input("Enter time period (in years) = "))
+T = float(input("Enter time period  = "))
 amount = P*(1+R/100)**T
 CI = amount - P
 print("The total amount is = ",amount)
